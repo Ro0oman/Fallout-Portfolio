@@ -1,10 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="snap">
 
 <head>
   <meta charset="utf-8" />
-  <meta name="keywords"
-    content="Full Stack Developer, Vue 3, JavaScript, Node.js, Laravel, PHP, Python, SQL, Roman Myziuk, Valencia, Spain">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-3SL67W0LS6"></script>
@@ -12,15 +11,16 @@
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
-
     gtag('config', 'G-3SL67W0LS6');
   </script>
-  <link rel="icon" type="image/png" href="../images/favicon.png">
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Roman Myziuk — Full Stack Web Developer | Vue 3 · Node · Laravel</title>
+
+  <title>Roman Myziuk — I train, I play, I code | Valencia</title>
   <meta name="description"
-    content="Full stack web developer based in Valencia, Spain. Vue 3, JavaScript, Node/Express and Laravel, with additional experience in Python and applied AI for data processes." />
+    content="I'm Roman, a developer in Valencia. I train, I play and I code, and in all of it I do the same thing: find a problem and work out a solution." />
+  <meta name="keywords"
+    content="Roman Myziuk, web developer, Valencia, running, boxing, calisthenics, Dark Souls, bonfires, Vue, Python, AI">
   <meta name="robots" content="index,follow" />
+  <link rel="icon" type="image/png" href="../images/favicon.png">
 
   <link rel="canonical" href="https://romandev.app/en/" />
   <link rel="alternate" href="https://romandev.app/" hreflang="es" />
@@ -28,567 +28,466 @@
   <link rel="alternate" href="https://romandev.app/" hreflang="x-default" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Roman Myziuk — Full Stack Web Developer" />
-  <meta property="og:title" content="Roman Myziuk — Full Stack Web Developer" />
+  <meta property="og:site_name" content="Roman Myziuk" />
+  <meta property="og:title" content="Roman Myziuk — I train, I play, I code" />
   <meta property="og:description"
-    content="Vue 3, JavaScript, Node/Express and Laravel. Components in production for a platform with 1M+ users, plus automation with Python and applied AI." />
+    content="I find a problem and work out a solution: training, gaming or at work." />
   <meta property="og:url" content="https://romandev.app/en/" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="es_ES" />
   <meta property="og:image" content="https://romandev.app/images/Designer.png" />
-  <meta property="og:image:alt" content="Roman Myziuk — Full Stack Web Developer" />
-
-  <!-- Twitter Cards -->
+  <meta property="og:image:alt" content="Roman Myziuk" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Roman Myziuk — Full Stack Web Developer" />
-  <meta name="twitter:description" content="Vue 3, JavaScript, Node/Express and Laravel, with Python and applied AI as a complement." />
+  <meta name="twitter:title" content="Roman Myziuk — I train, I play, I code" />
+  <meta name="twitter:description" content="I find a problem and work out a solution: training, gaming or at work." />
   <meta name="twitter:image" content="https://romandev.app/images/Designer.png" />
 
-  <meta name="theme-color" content="#3b82f6" />
+  <meta name="theme-color" content="#f3f1ec" />
   <link rel="manifest" href="../manifest.json" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" media="print" onload="this.media='all'">
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap">
-  </noscript>
-  <link rel="stylesheet" href="../css/styles.css?v=20261017">
-  <noscript>
-    <style>.timeline-item{opacity:1;transform:none}</style>
-  </noscript>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="../css/zonas.css?v=20261216c">
 
+  <script>
+    /* Language: a first visit with no saved choice goes to the version the browser asks for */
+    (function () {
+      try {
+        if (localStorage.getItem('lang') || /bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent)) return;
+        var l = (navigator.languages && navigator.languages[0] || navigator.language || 'en').toLowerCase();
+        if (/^(es|ca|gl|eu)/.test(l)) location.replace('../' + location.hash);
+      } catch (e) {}
+    })();
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Roman Myziuk",
-    "jobTitle": "Full Stack Web Developer",
+    "jobTitle": "Full Stack Developer",
     "url": "https://romandev.app/en/",
-    "worksFor": { "@type": "Organization", "name": "Infoverity" },
-    "knowsAbout": ["Vue.js", "JavaScript", "TypeScript", "Node.js", "Express", "Laravel", "PHP", "REST APIs", "Docker", "Python", "SQL Server", "Oracle", "PL/SQL", ".NET Core", "AI-assisted automation"],
+    "worksFor": { "@type": "Organization", "name": "Sopra Steria" },
+    "knowsLanguage": ["es", "en"],
+    "knowsAbout": ["Vue.js", "JavaScript", "Node.js", "Laravel", "Python", "AI automation", "Running", "Dark Souls"],
     "sameAs": [
       "https://www.linkedin.com/in/roman-myziuk/",
       "https://github.com/Ro0oman"
     ]
   }
   </script>
-  <script defer src="https://stats.romandev.app/script.js" data-website-id="d17bbdc2-7bae-4e59-b429-f8adfc84619c" data-domains="romandev.app,www.romandev.app" data-do-not-track="true"></script>
+  <script defer src="https://stats.romandev.app/script.js" data-website-id="d17bbdc2-7bae-4e59-b429-f8adfc84619c"
+    data-domains="romandev.app,www.romandev.app" data-do-not-track="true"></script>
 </head>
 
-<body>
-  <div class="bg-animation"></div>
+<body data-zone="yo">
+  <a class="skip" href="#entreno">Skip to content</a>
 
-  <header class="content-wrap">
-    <div class="wrap">
-      <nav aria-label="Main" class="content-box">
-        <div class="brand">Roman Myziuk</div>
-
-        <button class="menu-toggle" aria-label="Open menu">
-          <span></span><span></span><span></span>
-        </button>
-
-        <ul class="nav-links ">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li><a href="https://romandev.app/">Español</a></li>
-          <li><a href="https://github.com/Ro0oman" target="_blank" rel="noopener"><img src="../icons/github.svg"
-                alt="GitHub"></a> <a href="https://www.linkedin.com/in/roman-myziuk/" target="_blank"
-              rel="noopener"><img src="../icons/linkedin.svg" alt="LinkedIn"></a></li>
-        </ul>
-      </nav>
-    </div>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span>r</span><span>o</span><span>m</span><span>a</span><span>n</span><span>.</span></a>
+    <nav aria-label="Zones">
+      <a class="pill pill--fit" href="#entreno" data-zone-link="fit"><span><b>01</b> Training</span></a>
+      <a class="pill pill--souls" href="#juego" data-zone-link="souls"><b>02</b> Gaming</a>
+      <a class="pill pill--pro" href="#trabajo" data-zone-link="pro"><b>03</b> Work</a>
+    </nav>
+    <a class="lang" href="../" hreflang="es" lang="es">ES</a>
   </header>
-  <div class="content">
-    <main class="wrap">
-      <section class="hero">
-        <div>
-          <div class="hero-header">
-            <p class="hero-eyebrow">Full Stack Web Developer — Valencia, Spain · Remote / Hybrid · Available immediately</p>
-            <h1 class="hero-h1">Roman Myziuk</h1>
-            <h2 class="hero-h2">I build <strong>web applications</strong> with Vue, Node, Laravel and automation</h2>
-            <div class="btns hero-btns">
-              <a class="btn primary" href="mailto:romainot99@gmail.com">Hire / Get in touch</a>
-            </div>
 
-          </div>
-          <ul class="icon-list-header btns">
-            <li><img src="../icons/vue.svg" alt="Vue.js"> </li>
-            <li><img src="../icons/git.svg" alt="Git"> </li>
-            <li><img src="../icons/python.svg" alt="Python"> </li>
-            <li><img src="../icons/dotnet.svg" alt=".NET Core"> </li>
-            <li><img src="../icons/sql.svg" alt="SQL Server"> </li>
-            <li><img src="../icons/react.svg" alt="React"></li>
+  <ol class="dots" aria-label="Slides"></ol>
+
+  <div class="zone-flash" aria-hidden="true">
+    <div class="zone-flash__inner">
+      <span class="zone-flash__line"></span>
+      <p class="zone-flash__text"></p>
+      <span class="zone-flash__line"></span>
+    </div>
+  </div>
+
+  <main>
+    <!-- ================= INICIO ================= -->
+    <section id="inicio" class="slide slide--yo" data-zone="yo" data-title="Home">
+      <div class="yo__grid">
+        <div class="yo__text">
+          <p class="kicker reveal">Roman Myziuk · Valencia</p>
+          <h1 class="reveal">Hi, I'm Roman.</h1>
+          <p class="rotator reveal" aria-live="off"><span class="rotator__word" data-k="fit" data-words='[["fit","Training"],["souls","Gaming"],["pro","At work"]]'>Training</span>,
+            I find problems and solve them.</p>
+          <p class="lead reveal">I train, I play and I code, and in all of it I end up doing the same thing: I spot something
+            that doesn't work the way I'd like and I set out to fix it. Sometimes it's my training plan, sometimes a bonfire
+            guide and sometimes 300 undocumented workflows. This site is about all of that.</p>
+          <p class="lead lead--sm reveal">I code the way code gets written now: with AI at my side and no attachment to one
+            language. First I understand the problem, then I pick the tool.</p>
+          <ul class="stack reveal" aria-label="Stack">
+            <li>Vue 3</li><li>TypeScript</li><li>Node.js</li><li>Python</li><li>Laravel</li><li>.NET</li><li>SQL</li><li class="stack__ai">Claude · AI</li>
           </ul>
         </div>
-      </section>
+        <figure class="yo__photo reveal">
+          <i></i><i></i><i></i>
+          <img src="../images/micara.jpeg" alt="Photo of Roman" width="800" height="800">
+          <figcaption class="yo__tags">
+            <a class="pill pill--fit" href="#entreno"><span>Training</span></a>
+            <a class="pill pill--souls" href="#juego">Gaming</a>
+            <a class="pill pill--pro" href="#trabajo">Work</a>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="scroll-hint"><span></span>Scroll down: every zone is a different world</p>
+    </section>
 
+    <!-- ================= ENTRENO ================= -->
+    <section id="entreno" class="slide slide--fit" data-zone="fit" data-title="Training">
+      <div class="fit__bg" aria-hidden="true"><img src="../images/entreno-4-datos.jpg" alt=""></div>
+      <div class="speed" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <svg class="ecg" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 70 H360 l20 0 l12 -40 l14 80 l12 -60 l10 20 H720 l20 0 l12 -40 l14 80 l12 -60 l10 20 H1080 l20 0 l12 -40 l14 80 l12 -60 l10 20 H1440" />
+      </svg>
+      <div class="wrap">
+        <p class="kicker reveal">Zone 01 · cycling · running · boxing · strength</p>
+        <h2 class="fit__title reveal">I train.<br><span>I track it all.</span></h2>
+        <ul class="chips reveal">
+          <li>Indoor trainer at home</li>
+          <li>Running</li>
+          <li>Boxing, recently</li>
+          <li>Strength and calisthenics</li>
+        </ul>
+        <p class="fit__intro-text reveal">My watch and apps gave me scattered numbers. I wanted to know what's on today, how I'm doing
+          and which race I'm building towards. So I built the tools.</p>
+      </div>
+    </section>
 
-      <section id="about" class="about-compact">
-        <h2>About me</h2>
-        <p style="max-width:760px; font-size:1.05rem; line-height:1.7; color:#6b6b6b; margin-bottom:1.8rem;">
-          I'm Roman, a web developer with more than two years building frontend and backend in production. I work with Vue 3 (Composition API, Pinia, Vue Router, Vite) and JavaScript on the client, and with Laravel, Node/Express and .NET over SQL databases on the server. At TESI I built a component library for a platform with more than a million users; at Infoverity, alongside development work, I shipped to production a Python system that documents ETL workflows by integrating the Anthropic API. I work daily in English with teams in the US and EMEA.
-        </p>
-        <div class="value-grid">
-          <div class="value-card">
-            <h3>What I do best</h3>
-            <p>Taking a feature from end to end: interface, API, database and deployment. Without depending on someone else to close half the path.</p>
+    <section class="slide slide--fit" data-zone="fit" data-title="My training">
+      <div class="fit__bg" aria-hidden="true"><img src="../images/entreno-3-carreras.jpg" alt=""></div>
+      <div class="wrap">
+        <article class="project">
+          <div class="project__copy">
+            <p class="url reveal">entreno.romandev.app</p>
+            <h2 class="reveal">My training plan</h2>
+            <p class="reveal">It started as a dashboard for a marathon build. Now it's my whole plan: what's on today and
+              tomorrow, the week, the month with boxing, cycling, running and strength, and a countdown to my next races.</p>
+            <ul class="feat reveal">
+              <li>Today and tomorrow, with paces, heart-rate ranges and a plan B if it rains or something hurts</li>
+              <li>Monthly calendar and upcoming races with a target time</li>
+              <li>Data: hours per week, training load and a prediction for the next race</li>
+              <li>Fed by COROS and Hevy, and I adjust the plan by talking to Claude</li>
+            </ul>
+            <div class="actions reveal">
+              <a class="btn btn--lime" href="https://entreno.romandev.app/" target="_blank" rel="noopener">Open the app →</a>
+              <a class="btn btn--ghost" href="https://github.com/Ro0oman/entreno-valencia" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+                Code</a>
+            </div>
           </div>
-          <div class="value-card">
-            <h3>How I work</h3>
-            <p>Remote, or hybrid in Valencia. Fluent C1 English, international teams, Agile/Scrum. I value work-life balance and technical autonomy.</p>
+          <div class="slider reveal" data-slider aria-roledescription="carousel" aria-label="Screenshots of my training plan">
+            <div class="slider__track">
+              <button type="button" class="slider__slide"><img src="../images/entreno-1-hoy.jpg" alt="Today and tomorrow: boxing and an easy run with heart-rate range" width="860" height="1864" draggable="false"></button>
+              <button type="button" class="slider__slide"><img src="../images/entreno-3-carreras.jpg" alt="Monthly calendar and upcoming races with countdown" width="860" height="1864" draggable="false" loading="lazy"></button>
+              <button type="button" class="slider__slide"><img src="../images/entreno-4-datos.jpg" alt="Data: hours per week by sport and training load" width="860" height="1864" draggable="false" loading="lazy"></button>
+              <button type="button" class="slider__slide"><img src="../images/entreno-6-10k.jpg" alt="Road to the 10K: prediction versus target and pace at the same heart rate" width="860" height="1864" draggable="false" loading="lazy"></button>
+              <button type="button" class="slider__slide"><img src="../images/entreno-7-ficha.jpg" alt="A day card with the completed session" width="860" height="1864" draggable="false" loading="lazy"></button>
+              <button type="button" class="slider__slide"><img src="../images/entreno-2-calendario.jpg" alt="The week and the December calendar" width="860" height="1864" draggable="false" loading="lazy"></button>
+            </div>
+            <div class="slider__ui">
+              <div class="slider__dots"></div>
+              <div class="slider__progress" aria-hidden="true"><span></span></div>
+              <div class="slider__arrows">
+                <button type="button" class="slider__btn" data-dir="-1" aria-label="Previous screenshot">←</button>
+                <button type="button" class="slider__btn" data-dir="1" aria-label="Next screenshot">→</button>
+              </div>
+            </div>
           </div>
-          <div class="value-card">
-            <h3>What I'm looking for</h3>
-            <p>A product team where technology solves real problems, with a culture of trust and room to grow technically over the long term.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="slide slide--fit" data-zone="fit" data-title="Reppy">
+      <div class="fit__bg" aria-hidden="true"><img src="../images/reppy-app-boss.jpg" alt=""></div>
+      <div class="wrap">
+        <article class="project project--rev">
+          <div class="project__copy">
+            <p class="url reveal">reppy.romandev.app</p>
+            <h2 class="reveal">Reppy</h2>
+            <p class="reveal">Calisthenics is more addictive when every rep counts. Reppy tells you what to train for your next
+              skill, logs your progress and turns every rep into experience, damage and rewards.</p>
+            <ul class="feat reveal">
+              <li>Six RPG stats that level up as you train: STR, DEX, END, VIG, INT and FTH</li>
+              <li>Community boss fights: every pull-up, push-up or dip takes health off the boss</li>
+              <li>Leaderboards, a consistency heatmap, friends and progression guides</li>
+              <li>Free, in English and Spanish, and open source</li>
+            </ul>
+            <div class="actions reveal">
+              <a class="btn btn--lime" href="https://reppy.romandev.app/" target="_blank" rel="noopener">Open Reppy →</a>
+              <a class="btn btn--ghost" href="https://github.com/Ro0oman/Reppy" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+                Code</a>
+            </div>
           </div>
-        </div>
-      </section>
-
-      <section id="experience" class="section">
-        <h2 class="section-title">Professional Experience</h2>
-        <div class="experience-timeline">
-          <div class="timeline-line"></div>
-
-          <article class="timeline-item">
-            <div class="timeline-dot">
-              <a href="https://infoverity.com" target="_blank" rel="noopener" aria-label="Infoverity — visit website">
-                <img class="company-logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTv63BVvrqtvyQoMvMnnDET36fSH5bTXBTF4YPMcc4tVkD6-RQIMBeqs8&s=10" alt="Infoverity">
-              </a>
+          <div class="slider slider--wide reveal" data-slider aria-roledescription="carousel" aria-label="Reppy screenshots">
+            <div class="slider__track">
+              <button type="button" class="slider__slide"><img src="../images/reppy-app-panel.jpg" alt="Reppy: quick rep logging and the current boss" width="1600" height="1000" draggable="false"></button>
+              <button type="button" class="slider__slide"><img src="../images/reppy-app-boss.jpg" alt="Reppy: boss battle with phases and damage" width="1600" height="1000" draggable="false" loading="lazy"></button>
+              <button type="button" class="slider__slide"><img src="../images/reppy-app-perfil.jpg" alt="Reppy: profile with level, stats and calendar" width="1600" height="1000" draggable="false" loading="lazy"></button>
+              <button type="button" class="slider__slide"><img src="../images/reppy-app-inventario.jpg" alt="Reppy: gear inventory with stats" width="1600" height="1000" draggable="false" loading="lazy"></button>
+              <button type="button" class="slider__slide"><img src="../images/reppy-app-tienda.jpg" alt="Reppy: shop with items and chests" width="1600" height="1000" draggable="false" loading="lazy"></button>
             </div>
-            <div class="experience-card">
-              <h3>Software Developer</h3>
-              <p class="company">Infoverity — Full time</p>
-              <span class="date">Jan. 2024 - Present</span>
-              <p class="description">
-                Design and development of Python solutions with AI integration to automate the analysis and documentation of more than 300 PowerCenter ETL workflows, cutting technical documentation time by <strong>~90%</strong> —from weeks to hours— and contributing to new business opportunities for the team.
-                Development of internal applications, automation scripts and enterprise integrations with .NET, JavaScript, SQL Server and Oracle.
-                Technical and functional analysis, data validation with PL/SQL, and collaboration in Agile/Scrum environments with teams in the US and EMEA.
-              </p>
-              <div class="tech-pills">
-                <span class="tag">Python</span>
-                <span class="tag">Applied AI</span>
-                <span class="tag">JavaScript</span>
-                <span class="tag">.NET Core</span>
-                <span class="tag">SQL Server</span>
-                <span class="tag">Oracle / PL/SQL</span>
-                <span class="tag">REST APIs</span>
+            <div class="slider__ui">
+              <div class="slider__dots"></div>
+              <div class="slider__progress" aria-hidden="true"><span></span></div>
+              <div class="slider__arrows">
+                <button type="button" class="slider__btn" data-dir="-1" aria-label="Previous screenshot">←</button>
+                <button type="button" class="slider__btn" data-dir="1" aria-label="Next screenshot">→</button>
               </div>
             </div>
-          </article>
-
-
-          <article class="timeline-item">
-            <div class="timeline-dot">
-              <a href="https://www.tesi.es" target="_blank" rel="noopener" aria-label="TESI — visit website">
-                <img class="company-logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9vgIRkhbNWvK_ivOETHYTI3jFOIuFiz4f-QDjvTnT3aPTy6gJRv3biXem&s=10" alt="TESI">
-              </a>
-            </div>
-            <div class="experience-card">
-              <h3>Fullstack Web Developer — Vue.js + Laravel</h3>
-              <p class="company">TESI</p>
-              <span class="date">Sept. 2022 – Sept. 2023 · 1 year</span>
-              <p class="description">
-                Improved feature delivery speed by <strong>~60%</strong> by building a reusable Vue 3 SFC component library (Options API + Composition API) with TypeScript, Pinia and Vue Router for a platform with <strong>1M+ active users</strong>.
-                Enabled multilingual support in 3 languages (ES/EN/PT) with vue-i18n, ensured full responsive coverage with CSS3 Flexbox/Grid and mobile-first design, and implemented SVG sprites to eliminate redundant HTTP requests.
-                Developed Laravel/PHP endpoints, integrated REST APIs with Axios, and worked closely with UX/UI and backend teams.
-              </p>
-              <div class="tech-pills">
-                <span class="tag">Vue 3</span>
-                <span class="tag">Composition API</span>
-                <span class="tag">TypeScript</span>
-                <span class="tag">Pinia</span>
-                <span class="tag">Vue Router</span>
-                <span class="tag">Vite</span>
-                <span class="tag">vue-i18n</span>
-                <span class="tag">Laravel / PHP</span>
-                <span class="tag">Axios</span>
-                <span class="tag">SASS/BEM</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="projects" aria-label="Projects">
-        <h2>Featured projects</h2>
-        <div class="grid cols-2 gap-12">
-
-          <article class="card"
-            data-title="Valencia Marathon Panel — Running analysis"
-            data-why-label="Why"
-            data-why="I'm training for a sub-4h marathon and no app cross-referenced the watch data (.fit) with my specific physiology: my own heart-rate zones, aerobic decoupling, and a success probability that evolved with me. So I built it."
-            data-time-label="Stack"
-            data-time="Node.js · Express · Vanilla JS (no framework) · Docker · Coolify"
-            data-tech="Node.js, Express, JavaScript (ES modules), fit-file-parser, HMAC token authentication, Docker, Coolify, own VPS"
-            data-description="Mobile web app to steer a sub-4h marathon build-up. Upload the watch .fit file and it is parsed on the server (Node): real pace (time/distance), aerobic decoupling (pace:HR across halves, Pw:Hr style), time in heart-rate zones, splits with grade-adjusted pace (Minetti) and a 0-100 session score weighted by session type. Every analysis is persisted and archived by day. In Progress, a sub-4 probability combining durability, aerobic engine, efficiency and consistency, with its curve over time, plus trends for cadence, ACWR (load:risk, injury prevention) and the heart-rate cost of marathon pace. No dependencies beyond Express and no framework on the client: every piece written and understood end to end. Authentication with expiring HMAC tokens over the Bearer header, a healthcheck endpoint and persistence on a mounted volume. Deployed with Docker on my own VPS via Coolify, with a persistent volume and automated TLS."
-            data-images="../images/entreno-valencia-1.png,../images/entreno-valencia-2.png,../images/entreno-valencia-4.png,../images/entreno-valencia-3.png">
-            <div class="slider-container">
-              <div class="slider-wrapper">
-                <img class="slider-image" src="../images/entreno-valencia-1.png" alt="Valencia Marathon Panel — session score and .fit analysis" loading="lazy">
-              </div>
-            </div>
-            <div class="card-body">
-              <span class="card-badge">Personal project</span>
-              <h3>Valencia Marathon Panel</h3>
-              <p class="card-lead">
-                Running analysis app for a sub-4h marathon: imports the watch .fit file, analyses it (decoupling, zones, grade-adjusted pace, 0-100 score) and projects your success probability with its curve over time.
-              </p>
-              <ul class="card-highlights">
-                <li>.fit parsing in Node: real pace, aerobic decoupling, time in zones and grade-adjusted pace</li>
-                <li>0-100 session score and sub-4 probability with its evolution curve</li>
-                <li>REST API with no dependencies beyond Express · vanilla JavaScript frontend, no framework</li>
-                <li>Expiring HMAC token authentication, healthcheck and volume persistence</li>
-                <li>Docker on my own VPS with Coolify: persistent volume and automated TLS</li>
-              </ul>
-              <div class="tags">
-                <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">JavaScript</span><span class="tag">Docker</span><span class="tag">Coolify</span>
-              </div>
-              <p class="card-links">
-                <a href="https://github.com/Ro0oman/entreno-valencia" target="_blank" rel="noopener">GitHub</a>
-              </p>
-            </div>
-          </article>
-
-          <article class="card"
-            data-title="OverlayGenerator — Claude skill for OBS"
-            data-why-label="Why"
-            data-why="Building stream overlays in OBS means hours of cropping images, placing sources and wrestling with scenes, and template packs leave every channel looking the same. I wanted Claude to design the whole pack from the actual channel, and to install itself."
-            data-time-label="Stack"
-            data-time="Claude skill · HTML/CSS/JS · OBS WebSocket · Twitch chat"
-            data-tech="Claude Skill, HTML, CSS, JavaScript, OBS Studio 28+, OBS WebSocket, browser sources, Twitch chat, pack.json"
-            data-description="A Claude skill that designs a complete OBS overlay pack tailored to a specific Twitch channel. You give it your channel (or describe the stream, screenshots optional), it researches the content and tone, asks a few questions and proposes two design directions; you pick one and it returns a zip with scenes (starting soon, be right back, ending and main), alerts for subs, raids and bits, on-screen chat, a sub goal bar and custom pieces such as counters. It ships a control panel that docks into OBS as a custom dock, with buttons, hotkeys and Twitch chat commands restricted to mods, and an Install in OBS button that creates and positions scenes and sources over the WebSocket, repairing rather than duplicating when they already exist. It includes preview.html to see the pack before opening OBS, plus automatic design checks: overlap with the game HUD, screen space, text size and contrast. Everything runs locally, with no accounts or servers, reading Twitch chat anonymously. v1 beta: alerts and chat are Twitch-only, tested on Windows."
-            data-images="../images/overlay-generator-1.jpg,../images/overlay-generator-2.jpg,../images/overlay-generator-3.jpg,../images/overlay-generator-4.png">
-            <div class="slider-container">
-              <div class="slider-wrapper">
-                <img class="slider-image" src="../images/overlay-generator-1.jpg" alt="OverlayGenerator — OBS overlay pack with control panel" loading="lazy">
-              </div>
-            </div>
-            <div class="card-body">
-              <span class="card-badge">Personal project</span>
-              <h3>OverlayGenerator — Claude skill</h3>
-              <p class="card-lead">
-                A Claude skill that designs and installs a complete OBS overlay pack tailored to a Twitch channel: scenes, alerts, chat, goals and a control panel in one zip.
-              </p>
-              <ul class="card-highlights">
-                <li>Designed from the real channel, not a template: it proposes two directions and you choose</li>
-                <li>Full pack: starting soon/brb/ending scenes, sub, raid and bits alerts, chat and sub goal</li>
-                <li>Control panel as an OBS dock with buttons, hotkeys and mod-only chat commands</li>
-                <li>Install in OBS button: creates and positions scenes and sources over the WebSocket, repairing instead of duplicating</li>
-                <li>Design checks (HUD overlap, screen space, text size, contrast) and preview.html before opening OBS</li>
-                <li>Runs locally, no accounts or servers, reading Twitch chat anonymously</li>
-              </ul>
-              <div class="tags">
-                <span class="tag">Claude Skill</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span><span class="tag">OBS WebSocket</span><span class="tag">Twitch</span>
-              </div>
-              <p class="card-links">
-                <a href="https://github.com/Ro0oman/OverlayGenerator-Claude-Skill" target="_blank" rel="noopener">GitHub</a>
-              </p>
-            </div>
-          </article>
-
-          <article class="card"
-            data-title="Dark Souls bonfires — interactive travel guides"
-            data-why-label="Why"
-            data-why="Bonfire guides are long pages full of text and ads. I wanted to find any of them from a menu like the one in the game, with a gamepad too."
-            data-time-label="Stack"
-            data-time="Vanilla JavaScript · static generator in Node · Docker · Coolify"
-            data-tech="JavaScript, Node.js, HTML, CSS, Gamepad API, SEO, Docker, nginx, Coolify"
-            data-description="Two fan sites that recreate the bonfire travel menu of Dark Souls Remastered and Dark Souls II. Every bonfire has its own page in English and Spanish, with how to get there and what you need. You can browse them with mouse, keyboard or gamepad, check the route map and keep track of the bonfires you have found, saved in your browser. They are static sites built with a Node script, with no framework, and deployed with Docker on my own VPS through Coolify."
-            data-images="../images/hogueras-ds1-en.jpg,../images/hogueras-ds2-en.jpg">
-            <div class="slider-container">
-              <div class="slider-wrapper">
-                <img class="slider-image" src="../images/hogueras-ds1-en.jpg" alt="Dark Souls bonfire travel menu" loading="lazy">
-              </div>
-            </div>
-            <div class="card-body">
-              <span class="card-badge">Personal project</span>
-              <h3>Dark Souls I &amp; II bonfires</h3>
-              <p class="card-lead">
-                Two sites that recreate the travel menu of Dark Souls Remastered and Dark Souls II to find every bonfire and how to reach it.
-              </p>
-              <ul class="card-highlights">
-                <li>43 Dark Souls and 77 Dark Souls II bonfires, in English and Spanish</li>
-                <li>Mouse, keyboard and gamepad navigation</li>
-                <li>Route map and progress saved in the browser</li>
-                <li>Static site with one page per bonfire, built with search engines in mind</li>
-              </ul>
-              <div class="tags">
-                <span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">SEO</span><span class="tag">Docker</span><span class="tag">Coolify</span>
-              </div>
-              <p class="card-links">
-                <a href="https://ds1bonfires.romandev.app/en/" target="_blank" rel="noopener">Dark Souls I ↗</a>
-                <a href="https://ds2bonfires.romandev.app/en/" target="_blank" rel="noopener">Dark Souls II ↗</a>
-              </p>
-            </div>
-          </article>
-
-          <article class="card "
-            data-title="ETL documentation automation"
-            data-why-label="Why"
-            data-why="Built to turn complex ETL workflows into clear technical documentation, cutting repetitive manual work and improving the traceability of enterprise pipelines."
-            data-time-label="Impact"
-            data-time="300+ workflows processed · ~90% less documentation time"
-            data-tech="Python, Anthropic API, PowerCenter, XML, ETL, SQL, Oracle, SQL Server"
-            data-description="Python automation system that processes PowerCenter XML, analyses source → transformations → target flows, and generates structured documentation, diagrams and technical analysis of transformations and SQL queries. In production, with more than 300 workflows processed."
-            data-images="../images/etl-automation.svg">
-            <div class="slider-container">
-              <div class="slider-wrapper">
-                <img class="slider-image" src="../images/etl-automation.svg" alt="ETL documentation automation with Python and AI" loading="lazy">
-              </div>
-            </div>
-            <h3>ETL automation — Python + AI</h3>
-            <p>
-              Production system that documents PowerCenter ETL workflows from XML, generating summaries, diagrams and technical analysis with the Anthropic API.
-            </p>
-            <div class="tags">
-              <span class="tag">Python</span><span class="tag">Anthropic API</span><span class="tag">XML</span><span class="tag">SQL</span>
-            </div>
-          </article>
-
-
-        </div>
-      </section>
-
-      <section id="automation" class="section">
-        <h2 class="section-title">Python and applied AI</h2>
-        <p class="section-lead">
-          My complement to web development: turning repetitive manual processes into automated solutions with Python, LLM integration and large-scale data processing. In production, not in proofs of concept.
-        </p>
-        <div class="automation-grid">
-          <div class="auto-card">
-            <div class="auto-icon">⚡</div>
-            <h3>Measurable results in production</h3>
-            <p>300+ ETL workflows documented automatically, cutting technical documentation time from weeks to hours and contributing to new business opportunities for the team.</p>
           </div>
-          <div class="auto-card">
-            <div class="auto-icon">📊</div>
-            <h3>LLM integration in the pipeline</h3>
-            <p>End-to-end automation of the ETL workflow analysis cycle: from XML extraction to the generation of source→target diagrams and technical summaries, with the Anthropic API integrated into the process and structured prompting.</p>
-          </div>
-          <div class="auto-card">
-            <div class="auto-icon">⚙️</div>
-            <h3>Large-scale data processing</h3>
-            <p>Parsing, transformation and analysis of XML, JSON, CSV and proprietary formats. Scripts that process hundreds of files without human intervention, with data validation and automated reports.</p>
-          </div>
-          <div class="auto-card">
-            <div class="auto-icon">🤖</div>
-            <h3>Agents in the development workflow</h3>
-            <p>I use AI agents daily to speed up analysis, code generation and technical decisions — with my own judgement about what I accept and what I rewrite. Certified by Anthropic in API usage and in Agent Skills.</p>
-          </div>
-        </div>
-        <div class="automation-stack">
-          <span class="tag">Python</span>
-          <span class="tag">Anthropic API</span>
-          <span class="tag">Structured prompting</span>
-          <span class="tag">XML/JSON parsing</span>
-          <span class="tag">ETL automation</span>
-          <span class="tag">PowerCenter</span>
-          <span class="tag">SQL Server</span>
-          <span class="tag">Oracle / PL/SQL</span>
-          <span class="tag">REST APIs</span>
-          <span class="tag">pandas</span>
-        </div>
-      </section>
+        </article>
+      </div>
+    </section>
 
-      <section id="skills" aria-label="Skills">
-        <h2>Skills</h2>
-        <div class="skills-grid">
-
-          <article class="skill-card skill-highlight">
-            <div class="skill-card-header">
-              <img src="../icons/vue.svg" alt="Vue.js" class="skill-icon-lg">
-              <div>
-                <h3>Frontend</h3>
-                <span class="skill-level">2+ years in production</span>
-              </div>
-            </div>
-            <div class="skill-pills">
-              <span class="tag">Vue 3</span>
-              <span class="tag">Composition API</span>
-              <span class="tag">Pinia</span>
-              <span class="tag">Vue Router</span>
-              <span class="tag">vue-i18n</span>
-              <span class="tag">Vite</span>
-              <span class="tag">TypeScript</span>
-              <span class="tag">JavaScript ES6+</span>
-              <span class="tag">HTML5 / CSS3</span>
-              <span class="tag">SASS / BEM</span>
-              <span class="tag">Tailwind CSS</span>
-              <span class="tag">React (basic)</span>
-            </div>
-          </article>
-
-          <article class="skill-card">
-            <div class="skill-card-header">
-              <img src="../icons/dotnet.svg" alt=".NET" class="skill-icon-lg">
-              <div>
-                <h3>Backend & APIs</h3>
-                <span class="skill-level">Laravel · Node · .NET</span>
-              </div>
-            </div>
-            <div class="skill-pills">
-              <span class="tag">Laravel / PHP</span>
-              <span class="tag">Node.js / Express</span>
-              <span class="tag">.NET Core / C#</span>
-              <span class="tag">Flask / Python</span>
-              <span class="tag">REST APIs</span>
-              <span class="tag">Token authentication</span>
-            </div>
-          </article>
-
-          <article class="skill-card">
-            <div class="skill-card-header">
-              <img src="../icons/python.svg" alt="Python" class="skill-icon-lg">
-              <div>
-                <h3>Python & automation</h3>
-                <span class="skill-level">Automation and applied AI</span>
-              </div>
-            </div>
-            <div class="skill-pills">
-              <span class="tag">Python 3</span>
-              <span class="tag">Anthropic API</span>
-              <span class="tag">XML / JSON parsing</span>
-              <span class="tag">ETL automation</span>
-              <span class="tag">pandas</span>
-              <span class="tag">enterprise scripting</span>
-            </div>
-          </article>
-
-          <article class="skill-card">
-            <div class="skill-card-header">
-              <img src="../icons/sql.svg" alt="SQL" class="skill-icon-lg">
-              <div>
-                <h3>Databases</h3>
-                <span class="skill-level">SQL Server · Oracle · PostgreSQL</span>
-              </div>
-            </div>
-            <div class="skill-pills">
-              <span class="tag">PostgreSQL</span>
-              <span class="tag">SQL Server</span>
-              <span class="tag">Oracle</span>
-              <span class="tag">PL/SQL</span>
-              <span class="tag">Data modelling and queries</span>
-            </div>
-          </article>
-
-          <article class="skill-card">
-            <div class="skill-card-header">
-              <img src="../icons/git.svg" alt="Git" class="skill-icon-lg">
-              <div>
-                <h3>Tools & methodologies</h3>
-                <span class="skill-level">Agile / enterprise environments</span>
-              </div>
-            </div>
-            <div class="skill-pills">
-              <span class="tag">Git / GitHub</span>
-              <span class="tag">Docker</span>
-              <span class="tag">CI/CD</span>
-              <span class="tag">Coolify / VPS</span>
-              <span class="tag">Vercel</span>
-              <span class="tag">Agile / Scrum</span>
-              <span class="tag">Clean Code</span>
-            </div>
-          </article>
-
-        </div>
-      </section>
-
-      <section id="certifications-slider" aria-label="Certifications">
-        <h2>Certifications</h2>
-        <div class="slider-container">
-          <button class="slider-btn prev" aria-label="Previous">&#10094;</button>
-          <div class="slider-wrapper">
-            <a href="https://www.linkedin.com/in/roman-myziuk/details/certifications/" target="_blank" rel="noopener noreferrer">
-              <img class="slider-image" src="../images/certs/Skilljar Certificate Validation Information.jpg" alt="Claude with the Anthropic API — Anthropic" loading="lazy">
-            </a>
-            <a href="https://www.linkedin.com/in/roman-myziuk/details/certifications/" target="_blank" rel="noopener noreferrer">
-              <img class="slider-image" src="../images/certs/Introduction to agent skills.jpg" alt="Introduction to Agent Skills — Anthropic" loading="lazy">
-            </a>
-            <a href="https://www.linkedin.com/in/roman-myziuk/details/certifications/" target="_blank" rel="noopener noreferrer">
-              <img class="slider-image" src="../images/certs/curso Master Web Api ASP NET Core.jpg" alt="Master Web API ASP.NET Core (Clean Architecture) — Udemy" loading="lazy">
-            </a>
-          </div>
-          <button class="slider-btn next" aria-label="Next">&#10095;</button>
-        </div>
-      </section>
-
-      <section id="languages" aria-label="Languages">
-        <h2>Languages</h2>
-        <div class="lang-grid">
-          <div class="lang-card">
-            <div class="lang-header">
-              <img src="../flags/es.svg" alt="Spanish">
-              <div>
-                <strong>Spanish</strong>
-                <span class="lang-level">Native</span>
-              </div>
-            </div>
-            <div class="lang-bar"><div class="lang-bar-fill" style="width:100%"></div></div>
-            <p class="lang-detail">Mother tongue. Spoken and written communication in every professional and personal context.</p>
-          </div>
-          <div class="lang-card">
-            <div class="lang-header">
-              <img src="../flags/eng.svg" alt="English">
-              <div>
-                <strong>English</strong>
-                <span class="lang-level">C1 — Advanced professional</span>
-              </div>
-            </div>
-            <div class="lang-bar"><div class="lang-bar-fill" style="width:88%"></div></div>
-            <p class="lang-detail">Daily use in enterprise environments: technical meetings with US and EMEA teams, technical documentation, tickets, emails and asynchronous collaboration in English.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" aria-label="Contact">
-        <h2>Contact</h2>
-        <p>Looking for a developer who can build product end to end and automate what gets in the way?</p>
-        <div class="">
-          <a class="btn primary" href="mailto:romainot99@gmail.com">Let's talk</a>
-        </div>
-      </section>
-
-    </main>
-  </div>
-
-  <footer>
-    <div class="wrap">
-      <p>© <span id="year"></span> Roman Myziuk. Full Stack Web Developer.</p>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-  <!-- Project modal -->
-  <div id="project-modal" class="modal">
-    <div class="modal-content">
-      <span class="close-modal">&times;</span>
-      <div class="modal-grid">
-        <div class="modal-visuals">
-          <div class="modal-slider-container">
-            <!-- Populated by JS -->
-          </div>
-        </div>
-        <div class="modal-info">
-          <h2 id="modal-title"></h2>
-          <div class="modal-meta">
-            <span id="modal-why-tag"></span>
-            <span id="modal-time"></span>
-          </div>
-          <div id="modal-description" class="modal-description"></div>
-          <div class="modal-tech" id="modal-tech">
-            <!-- Populated by JS -->
-          </div>
+    <!-- ================= JUEGO ================= -->
+    <section id="juego" class="slide slide--souls" data-zone="souls" data-title="Gaming">
+      <canvas class="fx" data-fx="embers" aria-hidden="true"></canvas>
+      <div class="fog" aria-hidden="true"><i></i><i></i></div>
+      <div class="glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="souls__intro">
+          <p class="kicker reveal">Zone 02 · what I play</p>
+          <h2 class="souls__title"><span>I die.</span><span>I learn.</span><span>Back to the bonfire.</span></h2>
+          <p class="reveal">That's Dark Souls: one problem after another until it clicks. And while I play, other problems show
+            up: bonfire guides are endless pages full of text and ads, and I wanted to find any bonfire from a menu like the
+            game's own, with a controller too.</p>
+          <p class="souls__now reveal"><i></i>Right now: Dark Souls I and II</p>
         </div>
       </div>
-    </div>
-  </div>
+    </section>
 
-  <script src="../js/main.js?v=20261017"></script>
+    <section class="slide slide--souls" data-zone="souls" data-title="Bonfires">
+      <canvas class="fx" data-fx="embers" aria-hidden="true"></canvas>
+      <div class="glow" aria-hidden="true"></div>
+      <div class="wrap">
+        <h2 class="souls__heading reveal">So I made my own.</h2>
+        <div class="souls__grid">
+          <article class="bonfire reveal">
+            <a class="bonfire__img" href="https://ds1bonfires.romandev.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="../images/hogueras-ds1-en.jpg" alt="" loading="lazy">
+            </a>
+            <div class="bonfire__body">
+              <p class="url">ds1bonfires.romandev.app</p>
+              <h3>Dark Souls Bonfires</h3>
+              <p>43 bonfires, each with its own page: how to get there and what you need. Mouse, keyboard or controller,
+                and it remembers the ones you've found.</p>
+              <div class="bonfire__links">
+                <a href="https://ds1bonfires.romandev.app/" target="_blank" rel="noopener">Rest here →</a>
+                <a href="https://github.com/Ro0oman/hogueras-ds1" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+          <article class="bonfire reveal">
+            <a class="bonfire__img" href="https://ds2bonfires.romandev.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="../images/hogueras-ds2-en.jpg" alt="" loading="lazy">
+            </a>
+            <div class="bonfire__body">
+              <p class="url">ds2bonfires.romandev.app</p>
+              <h3>Dark Souls II Bonfires</h3>
+              <p>77 bonfires with a route map, in English and Spanish. I built it when I reached DS2 and missed the same thing.</p>
+              <div class="bonfire__links">
+                <a href="https://ds2bonfires.romandev.app/" target="_blank" rel="noopener">Rest here →</a>
+                <a href="https://github.com/Ro0oman/hogueras-ds2" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TRABAJO ================= -->
+    <section id="trabajo" class="slide slide--pro" data-zone="pro" data-title="Work">
+      <canvas class="fx" data-fx="grid" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <p class="kicker reveal">Zone 03 · work</p>
+        <h2 class="pro__title reveal"><s>Problem</s> → <em>solution.</em></h2>
+        <p class="pro__lead reveal">At work I do the same as at home, in a different tone: understand what hurts, build what fixes
+          it and measure whether it worked.</p>
+        <div class="stats">
+          <div class="stat"><strong data-count="300" data-suffix="+">300+</strong><span>ETL workflows documented with AI</span></div>
+          <div class="stat"><strong data-count="90" data-prefix="~" data-suffix="%">~90%</strong><span>less documentation time</span></div>
+          <div class="stat"><strong data-count="1" data-prefix="+" data-suffix="M">+1M</strong><span>users on the platform running my Vue components</span></div>
+          <div class="stat"><strong data-count="60" data-prefix="~" data-suffix="%">~60%</strong><span>faster feature delivery</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide--pro" data-zone="pro" data-title="ETL documentation">
+      <canvas class="fx" data-fx="grid" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <article class="case">
+          <header class="case__head">
+            <h2>AI-powered ETL documentation</h2>
+            <span class="case__tag">Infoverity · in production</span>
+          </header>
+          <div class="pipe" role="img" aria-label="Animation: XML files go into a Python script with Claude and come out as documents with diagrams">
+            <div class="pipe__in">
+              <div class="pipe__wire"></div>
+              <div class="xml xml--stack2">.xml</div>
+              <div class="xml xml--stack1">.xml</div>
+              <div class="xml">.xml</div>
+              <div class="xml xml--fly">.xml</div>
+              <div class="xml xml--fly" style="animation-delay:1s">.xml</div>
+              <div class="xml xml--fly" style="animation-delay:2s">.xml</div>
+            </div>
+            <div class="core">
+              <div class="core__ring"></div>
+              <div class="core__ring core__ring--2"></div>
+              <div class="core__body">python<br>+ claude</div>
+            </div>
+            <div class="pipe__out">
+              <div class="pipe__wire"></div>
+              <div class="doc doc--back"><b></b><b></b><b></b><b></b></div>
+              <div class="doc">
+                <b></b><b></b><b></b><b></b>
+                <svg viewBox="0 0 120 54" aria-hidden="true"><path d="M12 12 H60 V42 H108" /><circle cx="12" cy="12" r="5" /><circle cx="60" cy="27" r="5" /><circle cx="108" cy="42" r="5" /></svg>
+              </div>
+            </div>
+          </div>
+          <div class="case__steps">
+            <div class="step step--problem">
+              <p class="step__tag">The problem</p>
+              <p>300+ undocumented PowerCenter workflows. Doing it by hand took weeks.</p>
+            </div>
+            <div class="step step--how">
+              <p class="step__tag">What I did</p>
+              <p>A Python system that reads the XML, follows the source → transformations → target flow and writes
+                summaries, diagrams and SQL analysis with the Anthropic API.</p>
+            </div>
+            <div class="step step--result">
+              <p class="step__tag">The result</p>
+              <p>~90% less time: from weeks to hours. And new business opportunities for the team.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="slide slide--pro" data-zone="pro" data-title="Vue components">
+      <canvas class="fx" data-fx="grid" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <article class="case">
+          <header class="case__head">
+            <h2>Vue 3 component library</h2>
+            <span class="case__tag">TESI · platform with 1M+ users</span>
+          </header>
+          <div class="kit" aria-hidden="true">
+            <div class="k k--nav" style="--x:-120px;--y:-60px;--r:-6deg"><i></i><span>Home</span><span>Profile</span><span>Settings</span></div>
+            <div class="k k--card" style="--x:-200px;--y:40px;--r:8deg"><b></b><b></b><b></b></div>
+            <div class="k k--card" style="--x:0px;--y:140px;--r:-10deg"><b></b><b></b><b></b></div>
+            <div class="k k--card" style="--x:220px;--y:60px;--r:6deg"><b></b><b></b><b></b></div>
+            <div class="k k--input" style="--x:-160px;--y:120px;--r:4deg"><span>Search…</span><span>⌘K</span></div>
+            <div class="k k--toggle" style="--x:120px;--y:-80px;--r:-12deg"><i></i></div>
+            <div class="k k--btn" style="--x:240px;--y:-40px;--r:10deg">Save</div>
+            <div class="k k--tag" style="--x:-60px;--y:-140px;--r:-4deg"><span>ES</span><span>EN</span><span>PT</span></div>
+          </div>
+          <div class="case__steps">
+            <div class="step step--problem">
+              <p class="step__tag">The problem</p>
+              <p>Every feature rebuilt the same UI pieces, over and over.</p>
+            </div>
+            <div class="step step--how">
+              <p class="step__tag">What I did</p>
+              <p>A library of reusable Vue 3 components with TypeScript, Pinia and Vue Router, in three languages and
+                mobile-first.</p>
+            </div>
+            <div class="step step--result">
+              <p class="step__tag">The result</p>
+              <p>~60% faster feature delivery on a platform with over a million users.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="trayectoria" class="slide slide--pro" data-zone="pro" data-title="Career and languages">
+      <canvas class="fx" data-fx="grid" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <div class="two-col">
+          <div>
+            <h2 class="col-title reveal">Career</h2>
+            <div class="log">
+              <div class="log__bar"><i></i><i></i><i></i><span>git log --graph roman</span></div>
+              <div class="commit commit--head commit--new">
+                <p class="commit__line"><span class="commit__hash">2026</span> <span class="commit__ref">(<b>HEAD</b> → sopra-steria)</span>
+                  <span class="commit__wip">ongoing · <b data-since="2026-11-15">1 month</b> in</span></p>
+                <strong class="commit__title">Full Stack Developer · Sopra Steria</strong>
+                <span class="commit__date">Nov 2026 — present · insurance client</span>
+                <div class="commit__days" data-days-from="2026-11-15" aria-hidden="true"></div>
+                <ul>
+                  <li>Vue 3 frontend and a Node.js BFF: features, improvements and incident fixes end to end</li>
+                  <li>We talk to COBOL: its data reaches the BFF, we parse it and serve it from a dictionary of fields</li>
+                </ul>
+              </div>
+              <div class="commit">
+                <p class="commit__line"><span class="commit__hash">2024</span> <span class="commit__ref">(infoverity)</span></p>
+                <strong class="commit__title">Software Developer · Infoverity</strong>
+                <span class="commit__date">Jan 2024 — Nov 2026 · almost 3 years</span>
+                <ul>
+                  <li>Python with AI that documents 300+ PowerCenter ETL workflows (~90% less time)</li>
+                  <li>Internal apps, automations and integrations with .NET, JavaScript, SQL Server and Oracle, with US and EMEA teams</li>
+                </ul>
+              </div>
+              <div class="commit">
+                <p class="commit__line"><span class="commit__hash">2022</span> <span class="commit__ref">(tesi)</span></p>
+                <strong class="commit__title">Fullstack Web Developer · TESI</strong>
+                <span class="commit__date">Sep 2022 — Sep 2023 · Vue.js + Laravel</span>
+                <ul>
+                  <li>Vue 3 component library for a platform with 1M+ users (~60% faster delivery)</li>
+                  <li>Multilingual ES/EN/PT, Laravel/PHP endpoints and REST API integration</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h2 class="col-title reveal">Languages</h2>
+            <div class="langs">
+              <div class="lang-card reveal">
+                <div class="lang-card__head"><img src="../flags/es.svg" alt=""><strong>Spanish</strong><span>Native</span></div>
+                <div class="cefr" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+                <div class="cefr-labels" aria-hidden="true"><span>A1</span><span>A2</span><span>B1</span><span>B2</span><span>C1</span><span>C2</span></div>
+                <p>Native speaker, in any personal or professional context.</p>
+              </div>
+              <div class="lang-card reveal">
+                <div class="lang-card__head"><img src="../flags/eng.svg" alt=""><strong>English</strong><span>C1</span></div>
+                <div class="cefr" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+                <div class="cefr-labels" aria-hidden="true"><span>A1</span><span>A2</span><span>B1</span><span>B2</span><span>C1</span><span>C2</span></div>
+                <p>Every day at work: technical meetings with US and EMEA teams, documentation, tickets and emails.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer class="site-footer">
+          <span>© <span id="year">2026</span> Roman Myziuk · Valencia</span>
+          <nav aria-label="Links">
+            <a href="https://github.com/Ro0oman" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/roman-myziuk/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="../icons/cv.pdf">CV</a>
+          </nav>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lb" aria-label="Screenshot viewer">
+    <div class="lb__top">
+      <span class="lb__count"></span>
+      <span class="lb__hint">Click to zoom · ← → to move · Esc to close</span>
+      <button type="button" class="lb__close" aria-label="Close">✕</button>
+    </div>
+    <div class="lb__stage">
+      <button type="button" class="lb__nav lb__nav--prev" aria-label="Previous">←</button>
+      <img class="lb__img" alt="">
+      <button type="button" class="lb__nav lb__nav--next" aria-label="Next">→</button>
+    </div>
+    <div class="lb__thumbs"></div>
+  </dialog>
+
+  <script src="../js/zonas.js?v=20261216c"></script>
 </body>
 
 </html>
